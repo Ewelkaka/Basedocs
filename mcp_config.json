@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "visa-direct": {
+      "command": "python",
+      "args": ["mcp_server.py"],
+      "env": {
+        "VISA_API_KEY": "your_api_key_here",
+        "VISA_API_SECRET": "your_api_secret_here"
+      }
+    }
+  }
+}

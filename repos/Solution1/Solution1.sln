@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Global
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F09AE75D-2918-455F-BE66-3EFF69AFB0EA}
+	EndGlobalSection
+EndGlobal
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Solution1", "Solution1\Solution1.csproj", "{A1B2C3D4-E5F6-7890-1234-56789ABCDEF0}"
+	ProjectSection(ProjectDependencies) = postProject
+		EndProjectSection
+	ProjectSection(SolutionItems) = preProject
+		SolutionItemsReadmeFile = SolutionItems\Readme.txt
+	EndProjectSection
+	ProjectSection(ExtensibilityGlobals) = postProject
+		ProjectGuid = {A1B2C3D4-E5F6-7890-1234-56789ABCDEF0}
+		EndProjectSection	

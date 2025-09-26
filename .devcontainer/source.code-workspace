@@ -1,0 +1,47 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../OneDrive/Pulpit/APLIKACJE/Partnerstwo Viza"
+		}
+  ],
+	"settings": {
+		"workbench.list.horizontalScrolling": true,
+		"workbench.editor.centeredLayoutFixedWidth": true,
+		"workbench.editor.enablePreviewFromCodeNavigation": true,
+		"workbench.editor.pinnedTabsOnSeparateRow": true,
+		"debug.showBreakpointsInOverviewRuler": true,
+		"notebook.consolidatedRunButton": true,
+		"notebook.formatOnCellExecution": true,
+		"chat.checkpoints.showFileChanges": true,
+		"C_Cpp.debugger.useBacktickCommandSubstitution": true,
+		"workbench.commandPalette.experimental.suggestCommands": true,
+		"files.autoSave": "onFocusChange",
+		"python.analysis.typeCheckingMode": "basic"
+	},
+	"launch": {
+		"version": "0.2.0",
+		"configurations": [
+			{
+				"name": ".NET Core Attach",
+				"type": "coreclr",
+				"request": "attach",
+				"pipeTransport": {
+					"pipeCwd": "${workspaceFolder}",
+					"pipeProgram": "enter the fully qualified path for the pipe program name, for example '/usr/bin/ssh'",
+					"pipeArgs": [],
+					"debuggerPath": "enter the path for the debugger on the target machine, for example ~/vsdbg/vsdbg"
+				}
+			},
+			{
+				"name": "Python: Current File",
+				"type": "debugpy",
+				"request": "launch",
+				"program": "${file}",
+					"console": "integratedTerminal"
+			}
+		]
+	}
+}

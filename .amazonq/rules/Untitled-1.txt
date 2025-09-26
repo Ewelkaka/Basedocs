@@ -1,0 +1,14 @@
+{
+"gitlens.autolinks": [
+   {
+      "prefix": "#bug", // przykładowy prefix
+      "url": null
+   },
+   {
+      "alphanumeric": true,
+      "ignoreCase": true,
+      "prefix": "#22",
+      "url": "ewelinalesiak7.bio"
+   }
+]
+}

@@ -1,0 +1,18 @@
+{
+  "editor.bracketPairColorization.independentColorPoolPerBracketType": true,
+  "editor.experimental.asyncTokenizationVerification": true,
+  "workbench.list.horizontalScrolling": true,
+  "workbench.editor.centeredLayoutFixedWidth": true,
+  "workbench.editor.enablePreviewFromCodeNavigation": true,
+  "workbench.editor.pinnedTabsOnSeparateRow": true,
+  "debug.showBreakpointsInOverviewRuler": true,
+  "notebook.consolidatedRunButton": true,
+  "notebook.formatOnCellExecution": true,
+  "chat.checkpoints.showFileChanges": true,
+  "C_Cpp.debugger.useBacktickCommandSubstitution": true,
+  "cmake.allowUnsupportedPresetsVersions": true,
+  "workbench.commandPalette.experimental.suggestCommands": true,
+  "python.testing.pytestArgs": ["VisaDirectProject"],
+  "python.testing.unittestEnabled": false,
+  "python.testing.pytestEnabled": true
+}
